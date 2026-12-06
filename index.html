@@ -28,7 +28,7 @@
 <style>
   :root{
     --orange: #E59C58;
-    --orange-deep: #996F49;
+    --orange-deep: #7A5636;
     --orange-soft: #FFEACE;
     --green: #005B48;
     --green-deep: #00392D;
@@ -585,7 +585,7 @@
   }
   .green-band-text h2{ color: var(--white); font-size: clamp(1.7rem, 3vw, 2.3rem); margin-top:14px; }
   .green-band-text p{ color: #CFE3D8; margin-top: 14px; font-size: 1.02rem; max-width: 38ch; }
-  .green-band-btn{ margin-top: 26px; background: var(--orange); }
+  .green-band-btn{ margin-top: 26px; background: var(--orange); color: #17140F; }
   .green-band-btn .ripple{ background-color: rgba(255,255,255,.35); }
   .green-band-features{
     display:grid;
@@ -603,7 +603,7 @@
   .gb-card p{ font-size: .86rem; color: #C3D6CC; }
 
   /* -------- Orange CTA Band -------- */
-  .orange-band{ background: linear-gradient(135deg, var(--orange-deep), #7A5636); color: #fff; }
+  .orange-band{ background: linear-gradient(135deg, var(--orange-deep), #5E4129); color: #fff; }
   .orange-band-grid{
     display:grid;
     grid-template-columns: 1fr .95fr;
@@ -623,7 +623,7 @@
   .ob-info{ display:flex; gap: 10px; align-items:flex-start; }
   .ob-info svg{ width: 18px; height:18px; fill: rgba(255,255,255,.9); margin-top: 2px; flex-shrink:0; }
   .ob-info b{ display:block; font-size: .84rem; color: #fff; }
-  .ob-info span{ font-size: .82rem; color: rgba(255,255,255,.75); }
+  .ob-info span{ font-size: .82rem; color: rgba(255,255,255,.9); }
 
   .ob-form{
     background: var(--white);
@@ -670,7 +670,7 @@
 
   /* -------- Footer -------- */
   footer{
-    background: #100D08; color: #7A7264;
+    background: #100D08; color: #9C9384;
     padding: 56px 0 26px;
     font-size: .88rem;
   }
@@ -1038,7 +1038,7 @@
 <header id="site-header">
   <div class="header-inner">
     <div class="logo-wrap">
-      <img src="logo.png" alt="Dattakrupa Agro Engineering Works">
+      <img src="logo.png" alt="Dattakrupa Agro Engineering Works" width="1071" height="237">
     </div>
     <nav>
       <ul>
@@ -1065,6 +1065,7 @@
     </div>
   </div>
 </header>
+<main id="main">
 
 <section class="hero">
   <div class="hero-blob hero-blob-1"></div>
@@ -1092,7 +1093,7 @@
     <div class="hero-visual">
       <div class="hero-visual-frame">
         <div class="hero-visual-top" data-i18n="hero.visualTop">हळद, आले आणि ऊस पिकांसाठी भर लावण्याचे यंत्र (वीडर)</div>
-        <img src="images/weeder.jpg" alt="हळद, आले आणि ऊस भर लावण्याचे यंत्र (वीडर) - Dattakrupa Agro, वाई सातारा">
+        <img src="images/weeder.jpg" alt="हळद, आले आणि ऊस भर लावण्याचे यंत्र (वीडर) - Dattakrupa Agro, वाई सातारा" width="800" height="600" fetchpriority="high" decoding="async">
         <div class="hero-visual-bottom">
           <b data-i18n="hero.visualB">अधिक माहितीसाठी संपर्क 9226772753</b>
           <span data-i18n="hero.visualAddr">पत्ता: मु. गोवेदिगर, भुईंज-शिवथर रोड, किसनवीर साखर कारखान्याजवळ, ता. वाई, जि. सातारा.</span>
@@ -1114,7 +1115,7 @@
     <div class="owner-photo-wrap">
       <div class="ring2"></div>
       <div class="ring"></div>
-      <img src="images/owner.jpg" alt="विठ्ठल नथू गाडेकर - मालक, Dattakrupa Agro Engineering Works">
+      <img src="images/owner.jpg" alt="विठ्ठल नथू गाडेकर - मालक, Dattakrupa Agro Engineering Works" width="600" height="800" loading="lazy" decoding="async">
       <div class="owner-badge">
         <b data-i18n="owner.name">विठ्ठल गाडेकर</b>
         <span data-i18n="owner.title">मालक, Dattakrupa Agro</span>
@@ -1150,19 +1151,19 @@
     </div>
     <div class="gallery-grid">
       <a class="g1" href="images/machine-5.jpg" target="_blank" rel="noopener">
-        <img src="images/machine-5.jpg" alt="ऊस लागवड मशीन शेतात - Dattakrupa Agro, वाई">
+        <img src="images/machine-5.jpg" alt="ऊस लागवड मशीन शेतात - Dattakrupa Agro, वाई" width="800" height="600" loading="lazy" decoding="async">
         <div class="gallery-cap" data-i18n="gallery.cap1">ऊस लागवड मशीन — शेतात तयार</div>
       </a>
       <a class="g2" href="images/machine-3.jpg" target="_blank" rel="noopener">
-        <img src="images/machine-3.jpg" alt="ऊस लागवड यंत्र - ट्रॅक्टरसह हवाई दृश्य">
+        <img src="images/machine-3.jpg" alt="ऊस लागवड यंत्र - ट्रॅक्टरसह हवाई दृश्य" width="800" height="600" loading="lazy" decoding="async">
         <div class="gallery-cap" data-i18n="gallery.cap2">ऊस लागवड यंत्र</div>
       </a>
       <a class="g3" href="images/machine-1.jpg" target="_blank" rel="noopener">
-        <img src="images/machine-1.jpg" alt="ऊस लागवड यंत्र क्लोजअप">
+        <img src="images/machine-1.jpg" alt="ऊस लागवड यंत्र क्लोजअप" width="800" height="600" loading="lazy" decoding="async">
         <div class="gallery-cap" data-i18n="gallery.cap3">ऊस लागवड यंत्र — क्लोजअप</div>
       </a>
       <a class="g4" href="images/machine-2.jpg" target="_blank" rel="noopener">
-        <img src="images/machine-2.jpg" alt="ऊस लागवड यंत्र काम करताना">
+        <img src="images/machine-2.jpg" alt="ऊस लागवड यंत्र काम करताना" width="800" height="600" loading="lazy" decoding="async">
         <div class="gallery-cap" data-i18n="gallery.cap4">ऊस लागवड यंत्र — प्रत्यक्ष काम सुरू</div>
       </a>
     </div>
@@ -1191,7 +1192,7 @@
     <div class="pgrid" id="productGrid">
       <div class="pcard" data-cat="लागवड" data-name="हळद आले बटाटा लागवड मशीन" data-name-en="Turmeric Ginger Potato Planting Machine" data-img="images/product-planting.jpg" data-tag="लागवड" data-tag-en="Planting" data-desc="जमिनीत योग्य खोलीवर बियाणे अचूक लागवड करणारे मजबूत यंत्र." data-desc-en="A sturdy machine that plants seeds at the right depth with precision." data-price="₹89,250">
         <span class="pcard-tag" data-i18n="filter.lagvad">लागवड</span>
-        <div class="pcard-img"><img src="images/product-planting.jpg" alt="हळद आले बटाटा लागवड मशीन"></div>
+        <div class="pcard-img"><img src="images/product-planting.jpg" alt="हळद आले बटाटा लागवड मशीन" width="800" height="600" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
           <h3 data-i18n="p1.name">हळद आले बटाटा लागवड मशीन</h3>
           <p data-i18n="p1.desc">हळद, आले आणि बटाटा लागवडीसाठी अचूक लागवड मशीन. शेतात कमी मजुरीत काम.</p>
@@ -1204,7 +1205,7 @@
 
       <div class="pcard" data-cat="काढणी" data-name="हळद आले बटाटा काढणी मशीन" data-name-en="Turmeric Ginger Potato Harvesting Machine" data-img="images/product-harvesting.jpg" data-tag="काढणी" data-tag-en="Harvesting" data-desc="मातीमधून पीक अलगद बाहेर काढणारे मजबूत काढणी यंत्र." data-desc-en="A sturdy harvesting machine that gently lifts the crop out of the soil." data-price="₹1,52,250">
         <span class="pcard-tag" data-i18n="filter.kadhani">काढणी</span>
-        <div class="pcard-img"><img src="images/product-harvesting.jpg" alt="हळद आले बटाटा काढणी मशीन"></div>
+        <div class="pcard-img"><img src="images/product-harvesting.jpg" alt="हळद आले बटाटा काढणी मशीन" width="800" height="600" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
           <h3 data-i18n="p2.name">हळद आले बटाटा काढणी मशीन</h3>
           <p data-i18n="p2.desc">हळद, आले, बटाटा काढणीसाठी — मातीमधून पीक अलगद बाहेर काढणारे, कष्ट कमी करणारे यंत्र.</p>
@@ -1217,7 +1218,7 @@
 
       <div class="pcard" data-cat="पेरणी" data-name="BBF प्लॅंटर 42 ते 60 HP पेरणी यंत्र" data-name-en="BBF Planter 42-60 HP Sowing Machine" data-img="images/product-perni.jpg" data-tag="पेरणी" data-tag-en="Sowing" data-desc="बेड पद्धतीने अचूक बियाणे व खत पेरणी करणारे यंत्र." data-desc-en="Sows seeds and fertilizer precisely using the bed-furrow method." data-price="₹70,350">
         <span class="pcard-tag" data-i18n="filter.perni">पेरणी</span>
-        <div class="pcard-img"><img src="images/product-perni.jpg" alt="BBF प्लॅंटर पेरणी यंत्र"></div>
+        <div class="pcard-img"><img src="images/product-perni.jpg" alt="BBF प्लॅंटर पेरणी यंत्र" width="800" height="600" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
           <h3 data-i18n="p3.name">BBF प्लॅंटर पेरणी यंत्र</h3>
           <p data-i18n="p3.desc">BBF पद्धतीने समान अंतरावर पेरणी, पीक व्यवस्थापन अधिक सोपे.</p>
@@ -1230,7 +1231,7 @@
 
       <div class="pcard" data-cat="लागवड" data-name="42 ते 60 HP ऊस लागवड मशीन" data-name-en="42-60 HP Sugarcane Planting Machine" data-img="images/machine-5.jpg" data-tag="लागवड" data-tag-en="Planting" data-desc="ऊस लागवडीचे काम जलद, अचूक व कमी मजुरीत करणारे यंत्र." data-desc-en="Makes sugarcane planting faster, more accurate and less labour-intensive." data-price="₹1,05,000">
         <span class="pcard-tag" data-i18n="filter.lagvad">लागवड</span>
-        <div class="pcard-img"><img src="images/machine-5.jpg" alt="ऊस लागवड मशीन"></div>
+        <div class="pcard-img"><img src="images/machine-5.jpg" alt="ऊस लागवड मशीन" width="800" height="600" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
           <h3 data-i18n="p4.name">ऊस लागवड मशीन</h3>
           <p data-i18n="p4.desc">ऊस लागवडीचे शेतकऱ्यांच्या सिद्ध झालेले, विश्वासाने वापरले जाणारे यंत्र.</p>
@@ -1243,7 +1244,7 @@
 
       <div class="pcard" data-cat="खोडवा" data-name="42 ते 60 HP खोडवा कटर" data-name-en="42-60 HP Stubble (Khodwa) Cutter" data-img="images/product-khodva.jpg" data-tag="खोडवा" data-tag-en="Stubble" data-desc="ऊस खोडवा तोडून पुढील पिकासाठी जमीन तयार करणारे यंत्र." data-desc-en="Cuts sugarcane stubble and prepares the field for the next crop." data-price="₹78,750">
         <span class="pcard-tag" data-i18n="filter.khodva">खोडवा</span>
-        <div class="pcard-img"><img src="images/product-khodva.jpg" alt="खोडवा कटर"></div>
+        <div class="pcard-img"><img src="images/product-khodva.jpg" alt="खोडवा कटर" width="800" height="600" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
           <h3 data-i18n="p5.name">खोडवा कटर</h3>
           <p data-i18n="p5.desc">ऊस खोडवा कटर — खोडवा जलद आणि स्वच्छ तोडणारे, मजबूत DK बांधणी.</p>
@@ -1256,7 +1257,7 @@
 
       <div class="pcard" data-cat="वीडर" data-name="DK वीडर / ऑर्चर्ड DK वीडर" data-name-en="DK Weeder / Orchard DK Weeder" data-img="images/weeder.jpg" data-tag="वीडर" data-tag-en="Weeder" data-desc="आंतरमशागत आणि बागांसाठी बहुपयोगी वीडर — 42-60 HP व 32-35 HP असे दोन प्रकार उपलब्ध." data-desc-en="A versatile weeder for row crops and orchards — available in 42-60 HP and 32-35 HP." data-price="">
         <span class="pcard-tag" data-i18n="filter.weeder">वीडर</span>
-        <div class="pcard-img"><img src="images/weeder.jpg" alt="DK वीडर"></div>
+        <div class="pcard-img"><img src="images/weeder.jpg" alt="DK वीडर" width="800" height="600" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
           <h3 data-i18n="p6.name">DK वीडर / ऑर्चर्ड DK वीडर</h3>
           <p data-i18n="p6.desc">आंतरमशागत आणि बागांसाठी बहुपयोगी वीडर.</p>
@@ -1360,10 +1361,11 @@
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="footer-map">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.2085591677615!2d74.02083427397325!3d17.828855489939805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc247488b52038b%3A0xe0b1740b4242bff4!2sDattakrupa%20Agro%20Engineering!5e0!3m2!1sen!2sin!4v1787650303840!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <iframe title="दत्तकृपा अ‍ॅग्रो वर्कशॉपचे स्थान - गोवेदिगर, वाई, सातारा (Google नकाशा)" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.2085591677615!2d74.02083427397325!3d17.828855489939805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc247488b52038b%3A0xe0b1740b4242bff4!2sDattakrupa%20Agro%20Engineering!5e0!3m2!1sen!2sin!4v1787650303840!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
     <a class="footer-map-card" href="https://maps.app.goo.gl/XFTPoe3c5xhjnyf6A" target="_blank" rel="noopener">
       <div class="map-ico">
